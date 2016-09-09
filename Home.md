@@ -55,7 +55,6 @@ Welcome to the LoveOnApp wiki!
 
 <a name="head2"></a>
 ### 2. Formatting:
-###### [Summary](#summary2)
 
 **2.1.** Use TAB to indent, with size 4.
 
@@ -101,7 +100,6 @@ Welcome to the LoveOnApp wiki!
 
 <a name="head3"></a>
 ### 3. Comments:
-###### [Summary](#summary3)
 
 **3.1.** The comments should have the same indentation as the code.
 
@@ -140,7 +138,6 @@ Welcome to the LoveOnApp wiki!
 ```
 <a name="head4"></a>
 ### 4. Good Practices:
-###### [Summary](#summary4)
 
 **4.1.** Numbers or strings can not be used to indicate discret values.
 
@@ -162,7 +159,6 @@ Welcome to the LoveOnApp wiki!
 
 <a name="head5"></a>
 ### 5. Exceptions:
-###### [Summary](#summary5)
 
 **5.1.** Exceptions should not be ignored.
 
