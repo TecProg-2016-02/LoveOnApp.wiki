@@ -8,7 +8,7 @@
 <a name="summary6"></a>
 <a name="summary7"></a>
 
-Este documento é um conjunto de convenções de código para ser usado no projeto LoveOn.
+This document is a set of code conventions to be used in the LoveOn.
 
 ### SUMÁRIO
 1. [Naming Conventions](#head1)<br />
