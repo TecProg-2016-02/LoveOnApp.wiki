@@ -1,5 +1,27 @@
 Welcome to the LoveOnApp wiki!
 
+#LoveOn - Stylesheet
+
+<a name="summary1"></a>
+<a name="summary2"></a>
+<a name="summary3"></a>
+<a name="summary4"></a>
+<a name="summary5"></a>
+<a name="summary6"></a>
+<a name="summary7"></a>
+
+This document is a set of code conventions to be used in the LoveOnt.
+
+### Summary
+1. [Naming Conventions](#head1)<br />
+2. [Indentation](#head2)<br />
+3. [File Organization](#head3)<br />
+4. [Commentaries](#head7)<br />
+5. [Declarations](#head13)<br />
+6. [Instructions](#head18)<br />
+7. [Good Practice](#head28)<br />
+7. [Exceptions](#head28)<br />
+
 <a name="head1"></a>
 ### 1. Naming:
 ###### [Summary](#summary1)
