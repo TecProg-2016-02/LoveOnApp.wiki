@@ -85,9 +85,7 @@ $scope.allLocations = function() {
 
 ```Java
 // good example 
-
-
-// bad example
+$scope.pageSize = $scope.currentPage * DEFAULT_PAGE_SIZE_STEP;
 
 ```
 
@@ -108,20 +106,44 @@ $scope.allLocations = function() {
 
 ```Java
 // good example 
-
+  $scope.closeModal = function() {
+      $scope.modal.hide();
+  };
 
 // bad example
-
+  $scope.closeModal = function() {
+  $scope.modal.hide();
+  };
 ```
 
 **2.2.** Use a blank line to separate logic groups.
 
 ```Java
 // good example 
+$scope.createRoom = function(roomId) {
+    if (!roomId) return;
 
+    // $rootScope.roomId = roomId;
+    $scope.rooms.$add({
+      id: roomId,
+      slug: roomId.split(/\s+/g).join('-')
+    });
+
+    // $location.path('/rooms/' + roomId);
+    console.log($scope.rooms);
+  };
 
 // bad example
-
+$scope.createRoom = function(roomId) {
+    if (!roomId) return;
+    // $rootScope.roomId = roomId;
+    $scope.rooms.$add({
+      id: roomId,
+      slug: roomId.split(/\s+/g).join('-')
+    });
+    // $location.path('/rooms/' + roomId);
+    console.log($scope.rooms);
+  };
 ```
 
 **2.3.** Lines should have less than 100 characters.
@@ -138,40 +160,53 @@ $scope.allLocations = function() {
 
 ```Java
 // good example 
-
+ var scrollBottom = function() {
+    // Resize and then scroll to the bottom
+    $ionicScrollDelegate.resize();
+    $timeout(function() {
+      $ionicScrollDelegate.scrollBottom();
+    });
+  };
 
 // bad example
-
+  var scrollBottom = function() 
+ {
+    // Resize and then scroll to the bottom
+    $ionicScrollDelegate.resize();
+    $timeout(function() 
+    {
+      $ionicScrollDelegate.scrollBottom();
+    });
+  };
 ```
 
 **2.5.** There should be spaces around operators, comparators, =, : and ?.
 
 ```Java
 // good example 
-
-
+  if ($scope.messages.length) {
+      loaded = true;
+    }
 // bad example
-
+  if ($scope.messages.length){
+      loaded=true;
+    }
 ```
 
 **2.6.** There should be no spaces after (, [ and before ), ].
 
 ```Java
 // good example 
-
-
-// bad example
-
-```
-
-**2.7.** In loops, there should be one space after semicolons.
-
-```Java
-// good example 
-
+$scope.rightButtons = [
+   {
+      type: 'button-energized',
+... }
 
 // bad example
-
+$scope.rightButtons=[
+    {
+      type: 'button-energized',
+... }
 ```
 
 <a name="head3"></a>
@@ -181,45 +216,45 @@ $scope.allLocations = function() {
 
 ```Java
 // good example 
-
+  var scrollBottom = function() {
+    // Resize and then scroll to the bottom
+    $ionicScrollDelegate.resize();
+    $timeout(function() {
+      $ionicScrollDelegate.scrollBottom();
+    });
+  };
 
 // bad example
-
+  var scrollBottom = function() {
+  // Resize and then scroll to the bottom
+    $ionicScrollDelegate.resize();
+    $timeout(function() {
+      $ionicScrollDelegate.scrollBottom();
+    });
+  };
 ```
 
 **3.2.** The comments should start with uppercase.
 
 ```Java
 // good example 
-
+function setOptions(srcType) {
+      var options = {
+        // Some common settings are 20, 50, and 100
+        quality: 50,
+... }
 
 // bad example
-
+function setOptions(srcType) {
+      var options = {
+        //some common settings are 20, 50, and 100
+        quality: 50,
+... }
 ```
 
 **3.3.** The comments should be written in the language used in the code.
 
-**3.4.** It has to be used // to comments with just one line and /* … */ to comments with more than one line.
-
-```Java
-// good example 
-
-
-// bad example
-
-```
-
-**3.5.** It is necessary to put one blank space after the opening of a comment and after the ending of the comment in case of comments with more than one line.
-
-```Java
-// good example 
-
-
-// bad example
-
-```
-
-**3.6** File header
+**3.4** File header
 ```Java
 // example
 /*
@@ -231,35 +266,18 @@ $scope.allLocations = function() {
 <a name="head4"></a>
 ### 4. Good Practices:
 
-**4.1.** Numbers or strings can not be used to indicate discret values.
+**4.1.** Use constants instead of fixed numbers and strings in the code.
 
 ```Java
 // good example 
+$ionicPlatform.ready(function() {
 
+       var posOptions = {
+           enableHighAccuracy: true,
+           timeout: 3000,
+           maximumAge: 0
+... }
 
-// bad example
-
-```
-
-**4.2.** Use constants instead of fixed numbers and strings in the code.
-
-```Java
-// good example 
-
-
-// bad example
-
-```
-
-**4.3.** A method must do only one task.
-
-```Java
-// good example 
-
-
-// bad example
-
-```
 
 <a name="head5"></a>
 ### 5. Exceptions:
