@@ -27,11 +27,18 @@ This document is a set of code conventions to be used in the LoveOnt.
 ###### [Summary](#summary1)
 
 **1.1.** Use camelCase to name attributes.
+```Java
+// good example 
+ var toDataURL = function(src, callback, outputFormat) {
+...
+}
 
-// good example
-
+```Java
 // bad example
-
+var todataurl = function(src, callback, outputFormat) {
+...
+}
+```
 **1.2.** Use camelCase to name methods and parameters.
 
 // good example
