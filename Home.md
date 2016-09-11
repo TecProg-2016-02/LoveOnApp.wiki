@@ -33,7 +33,6 @@ This document is a set of code conventions to be used in the LoveOnt.
 ...
 }
 
-```Java
 // bad example
 var todataurl = function(src, callback, outputFormat) {
 ...
