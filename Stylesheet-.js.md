@@ -16,11 +16,11 @@ This document is a set of code conventions to be used in the LoveOnt.
 1. [Naming Conventions](#head1)<br />
 2. [Indentation](#head2)<br />
 3. [File Organization](#head3)<br />
-4. [Commentaries](#head7)<br />
-5. [Declarations](#head13)<br />
-6. [Instructions](#head18)<br />
-7. [Good Practice](#head28)<br />
-7. [Exceptions](#head28)<br />
+4. [Commentaries](#head4)<br />
+5. [Declarations](#head5)<br />
+6. [Instructions](#head6)<br />
+7. [Good Practice](#head7)<br />
+7. [Exceptions](#head8)<br />
 
 <a name="head1"></a>
 ### 1. Naming:
@@ -101,6 +101,7 @@ $scope.pageSize = $scope.currentPage * DEFAULT_PAGE_SIZE_STEP;
 
 <a name="head2"></a>
 ### 2. Formatting:
+###### [Summary](#summary2)
 
 **2.1.** Use TAB to indent, with size 4.
 
@@ -211,6 +212,7 @@ $scope.rightButtons=[
 
 <a name="head3"></a>
 ### 3. Comments:
+###### [Summary](#summary3)
 
 **3.1.** The comments should have the same indentation as the code.
 
@@ -265,6 +267,7 @@ function setOptions(srcType) {
 ```
 <a name="head4"></a>
 ### 4. Good Practices:
+###### [Summary](#summary4)
 
 **4.1.** Use constants instead of fixed numbers and strings in the code.
 
@@ -277,10 +280,11 @@ $ionicPlatform.ready(function() {
            timeout: 3000,
            maximumAge: 0
 ... }
-
+```
 
 <a name="head5"></a>
 ### 5. Exceptions:
+###### [Summary](#summary5)
 
 **5.1.** Exceptions should not be ignored.
 
